@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0c11"/><stop offset="1" stop-color="#12151d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6b8bff"/><stop offset="1" stop-color="#9b6bff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0" r="1">
+      <stop offset="0" stop-color="#6b8bff" stop-opacity="0.22"/><stop offset="0.6" stop-color="#6b8bff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.09"/>
+
+  <!-- logo -->
+  <rect x="64" y="70" width="60" height="60" rx="16" fill="url(#accent)"/>
+  <text x="94" y="112" font-family="monospace" font-size="30" font-weight="bold" fill="#fff" text-anchor="middle">&lt;/&gt;</text>
+  <text x="146" y="100" font-size="40" font-weight="700" fill="#e8ecf5">XML <tspan fill="#8aa2ff">Studio</tspan></text>
+  <text x="148" y="132" font-size="18" fill="#9aa5bd">See your XML five ways — fast, private, in the browser.</text>
+
+  <!-- view chips -->
+  <g font-size="18" font-weight="600">
+    <g transform="translate(64,190)">
+      <rect width="176" height="110" rx="14" fill="#161a24" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="20" y="42" fill="#7ee787" font-family="monospace">&lt;/&gt;</text>
+      <text x="20" y="74" fill="#e8ecf5">Source</text>
+      <text x="20" y="98" fill="#64708a" font-size="13">syntax + folding</text>
+    </g>
+    <g transform="translate(256,190)">
+      <rect width="176" height="110" rx="14" fill="#161a24" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="20" y="74" fill="#e8ecf5">Tree</text>
+      <text x="20" y="98" fill="#64708a" font-size="13">type chips + meta</text>
+      <circle cx="150" cy="34" r="6" fill="#79c0ff"/><circle cx="132" cy="52" r="5" fill="#d2a8ff"/><circle cx="150" cy="52" r="5" fill="#7ee787"/>
+    </g>
+    <g transform="translate(448,190)">
+      <rect width="176" height="110" rx="14" fill="#161a24" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="20" y="74" fill="#e8ecf5">Graph</text>
+      <text x="20" y="98" fill="#64708a" font-size="13">node-link map</text>
+      <circle cx="128" cy="36" r="7" fill="none" stroke="#6b8bff" stroke-width="2"/>
+      <circle cx="156" cy="24" r="6" fill="none" stroke="#8aa2ff" stroke-width="2"/>
+      <circle cx="156" cy="50" r="6" fill="none" stroke="#8aa2ff" stroke-width="2"/>
+      <path d="M134,33 L150,26 M134,39 L150,48" stroke="#3a4257" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(640,190)">
+      <rect width="176" height="110" rx="14" fill="#161a24" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="20" y="74" fill="#e8ecf5">Table</text>
+      <text x="20" y="98" fill="#64708a" font-size="13">records → rows</text>
+      <g stroke="#3a4257" stroke-width="1.5"><path d="M122,24 h34 M122,38 h34 M139,24 v20"/></g>
+    </g>
+    <g transform="translate(832,190)">
+      <rect width="304" height="110" rx="14" fill="#161a24" stroke="#ffffff" stroke-opacity="0.09"/>
+      <text x="20" y="74" fill="#e8ecf5">JSON / YAML</text>
+      <text x="20" y="98" fill="#64708a" font-size="13">convert with fidelity warnings</text>
+      <text x="250" y="52" font-family="monospace" font-size="26" fill="#f0a35e">{ }</text>
+    </g>
+  </g>
+</svg>

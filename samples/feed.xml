@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>The Frontend Dispatch</title>
+    <link>https://example.com/</link>
+    <description>Weekly notes on building for the web.</description>
+    <lastBuildDate>2026-07-10T09:30:00Z</lastBuildDate>
+    <item>
+      <guid>a1f2c3d4-e5b6-4789-90ab-cdef01234567</guid>
+      <title>Streaming parsers in the browser</title>
+      <link>https://example.com/streaming-parsers</link>
+      <author>rae@example.com</author>
+      <pubDate>2026-07-08T12:00:00Z</pubDate>
+      <category>performance</category>
+      <description><![CDATA[
+        <p>You can parse <strong>hundreds of megabytes</strong> without freezing the tab.</p>
+        <ul><li>Use a Web Worker</li><li>Virtualise the DOM</li></ul>
+      ]]></description>
+    </item>
+    <item>
+      <guid>b2a3c4d5-f6e7-4890-a1bc-def012345678</guid>
+      <title>Type detection for messy data</title>
+      <link>https://example.com/type-detection</link>
+      <author>lin@example.com</author>
+      <pubDate>2026-07-01T12:00:00Z</pubDate>
+      <category>data</category>
+      <description><![CDATA[<p>Colours like <code>#4f6ef7</code>, dates, URLs and more.</p>]]></description>
+    </item>
+  </channel>
+</rss>

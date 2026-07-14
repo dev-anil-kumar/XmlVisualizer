@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Application configuration -->
+<application name="Aurora" version="3.14.2">
+  <server host="10.0.1.42" port="8443" secure="true" />
+  <theme primary="#4f6ef7" accent="#9b6bff" radius="12" />
+  <admin email="ops@aurora.dev" phone="+1 415 555 0142" />
+  <deployedAt>2026-05-30T18:22:05Z</deployedAt>
+  <featureFlags>{"newEditor":true,"maxUploadMB":512,"beta":["graph","table"]}</featureFlags>
+  <endpoints>
+    <endpoint id="1" url="https://api.aurora.dev/v3/users" method="GET" />
+    <endpoint id="2" url="https://api.aurora.dev/v3/orders" method="POST" />
+  </endpoints>
+  <notice><![CDATA[<b>Heads up:</b> maintenance window on <a href="https://status.aurora.dev">Sunday</a>.]]></notice>
+  <token>eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjMiLCJuYW1lIjoiQXVyb3JhIn0.4pcPyMD09olPSyXnrXCjTwXyr</token>
+</application>
